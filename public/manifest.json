@@ -1,0 +1,18 @@
+{
+  "name": "مقهى تقدمي — Progressive Café",
+  "short_name": "Progressive Café",
+  "description": "أجود أنواع القهوة والمشروبات في الكويت",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
